@@ -1,0 +1,23 @@
+[project]
+name = "edgar-cli"
+version = "0.1.0"
+description = "Typed, tested CLI for SEC EDGAR filings and XBRL fundamentals"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "requests>=2.34.2",
+    "typer>=0.29.3",
+]
+
+[project.scripts]
+edgar = "edgar_cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+]
